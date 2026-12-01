@@ -75,11 +75,11 @@
         <a href="tel:0313291297" class="flex items-center gap-1 hover:text-sba-burgundy transition">
           <i data-lucide="phone" class="w-3 h-3 text-sba-burgundy"></i> 031 329 1297
         </a>
-        <a href="https://wa.me/27837778392" target="_blank" class="flex items-center gap-1 hover:text-sba-burgundy transition">
+        <a href="https://wa.me/27837778392" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1 hover:text-sba-burgundy transition">
           <i data-lucide="message-square" class="w-3 h-3 text-sba-burgundy"></i> WhatsApp: 083 777 8392
         </a>
-        <a href="mailto:info@smallbusinessacademy.college" class="hidden md:flex items-center gap-1 hover:text-sba-burgundy transition">
-          <i data-lucide="mail" class="w-3 h-3 text-sba-burgundy"></i> info@smallbusinessacademy.college
+        <a href="mailto:info@smallbusinessacademy.org.za" class="hidden md:flex items-center gap-1 hover:text-sba-burgundy transition">
+          <i data-lucide="mail" class="w-3 h-3 text-sba-burgundy"></i> info@smallbusinessacademy.org.za
         </a>
       </div>
       <div>
@@ -164,34 +164,46 @@
       </div>
 
       <div id="wheel-section" class="lg:col-span-7 relative flex flex-col md:flex-row items-center justify-center lg:justify-between gap-6 py-4">
-        <div class="relative w-72 h-72 sm:w-80 sm:h-80 rounded-full border-4 border-sba-burgundy flex items-center justify-center shadow-2xl bg-white/95 backdrop-blur-sm overflow-hidden z-20 flex-shrink-0">
+        <div class="relative w-80 h-80 sm:w-96 sm:h-96 rounded-full border-4 border-sba-burgundy flex items-center justify-center shadow-2xl bg-white/95 backdrop-blur-sm overflow-hidden z-20 flex-shrink-0">
           <div class="wheel-orbit absolute inset-0 w-full h-full rounded-full">
-            <div class="absolute top-3 left-1/2 -translate-x-1/2">
-              <button onclick="selectWheelNode(0)" class="wheel-node w-12 h-12 bg-sba-burgundy rounded-full flex items-center justify-center text-white shadow-lg transition transform hover:scale-115 z-30">
-                <div class="wheel-counter-rotate"><i data-lucide="hammer" class="w-5 h-5"></i></div>
+            <div class="absolute top-2.5 left-1/2 -translate-x-1/2">
+              <button onclick="selectWheelNode(0)" class="wheel-node w-14 h-14 bg-sba-burgundy rounded-full flex items-center justify-center text-white shadow-lg transition transform hover:scale-105 z-30">
+                <div class="wheel-counter-rotate flex flex-col items-center">
+                  <i data-lucide="hammer" class="w-4 h-4"></i>
+                  <span class="text-[8px] font-bold leading-tight mt-0.5 whitespace-nowrap">Trades</span>
+                </div>
               </button>
             </div>
-            <div class="absolute top-1/2 right-3 -translate-y-1/2">
-              <button onclick="selectWheelNode(1)" class="wheel-node w-12 h-12 bg-white border-2 border-sba-burgundy rounded-full flex items-center justify-center text-sba-burgundy shadow-lg transition transform hover:scale-115 z-30">
-                <div class="wheel-counter-rotate"><i data-lucide="shield-check" class="w-5 h-5"></i></div>
+            <div class="absolute top-1/2 right-2.5 -translate-y-1/2">
+              <button onclick="selectWheelNode(1)" class="wheel-node w-14 h-14 bg-white border-2 border-sba-burgundy rounded-full flex items-center justify-center text-sba-burgundy shadow-lg transition transform hover:scale-105 z-30">
+                <div class="wheel-counter-rotate flex flex-col items-center">
+                  <i data-lucide="shield-check" class="w-4 h-4"></i>
+                  <span class="text-[8px] font-bold leading-tight mt-0.5 whitespace-nowrap">OHS</span>
+                </div>
               </button>
             </div>
-            <div class="absolute bottom-3 left-1/2 -translate-x-1/2">
-              <button onclick="selectWheelNode(2)" class="wheel-node w-12 h-12 bg-white border-2 border-sba-burgundy rounded-full flex items-center justify-center text-sba-burgundy shadow-lg transition transform hover:scale-115 z-30">
-                <div class="wheel-counter-rotate"><i data-lucide="graduation-cap" class="w-5 h-5"></i></div>
+            <div class="absolute bottom-2.5 left-1/2 -translate-x-1/2">
+              <button onclick="selectWheelNode(2)" class="wheel-node w-14 h-14 bg-white border-2 border-sba-burgundy rounded-full flex items-center justify-center text-sba-burgundy shadow-lg transition transform hover:scale-105 z-30">
+                <div class="wheel-counter-rotate flex flex-col items-center">
+                  <i data-lucide="graduation-cap" class="w-4 h-4"></i>
+                  <span class="text-[8px] font-bold leading-tight mt-0.5 whitespace-nowrap">Training</span>
+                </div>
               </button>
             </div>
-            <div class="absolute top-1/2 left-3 -translate-y-1/2">
-              <button onclick="selectWheelNode(3)" class="wheel-node w-12 h-12 bg-white border-2 border-sba-burgundy rounded-full flex items-center justify-center text-sba-burgundy shadow-lg transition transform hover:scale-115 z-30">
-                <div class="wheel-counter-rotate"><i data-lucide="briefcase" class="w-5 h-5"></i></div>
+            <div class="absolute top-1/2 left-2.5 -translate-y-1/2">
+              <button onclick="selectWheelNode(3)" class="wheel-node w-14 h-14 bg-white border-2 border-sba-burgundy rounded-full flex items-center justify-center text-sba-burgundy shadow-lg transition transform hover:scale-105 z-30">
+                <div class="wheel-counter-rotate flex flex-col items-center">
+                  <i data-lucide="briefcase" class="w-4 h-4"></i>
+                  <span class="text-[8px] font-bold leading-tight mt-0.5 whitespace-nowrap">Business</span>
+                </div>
               </button>
             </div>
           </div>
 
-          <div id="wheel-center" class="w-40 h-40 sm:w-48 sm:h-48 rounded-full bg-white border-2 border-sba-burgundy flex flex-col items-center justify-center text-center p-3 z-20 shadow-2xl">
-            <i id="wheel-icon" data-lucide="wrench" class="w-7 h-7 text-sba-burgundy mb-1"></i>
-            <h3 id="wheel-title" class="text-xs sm:text-sm font-extrabold text-gray-900 leading-tight">Construction Trades</h3>
-            <p id="wheel-desc" class="text-[10px] sm:text-[11px] text-gray-600 mt-1 leading-snug max-w-[140px]">Electrician, Plumber, Welder, Bricklayer & Trade Testing.</p>
+          <div id="wheel-center" class="w-36 h-36 sm:w-40 sm:h-40 rounded-full bg-white border-2 border-sba-burgundy flex flex-col items-center justify-center text-center p-3 z-20 shadow-2xl">
+            <i id="wheel-icon" data-lucide="wrench" class="w-6 h-6 text-sba-burgundy mb-1"></i>
+            <h3 id="wheel-title" class="text-xs font-extrabold text-gray-900 leading-tight">Construction Trades</h3>
+            <p id="wheel-desc" class="text-[9px] sm:text-[10px] text-gray-600 mt-1 leading-snug max-w-[125px]">Electrician, Plumber, Welder, Bricklayer & Trade Testing.</p>
           </div>
         </div>
 
@@ -280,6 +292,24 @@
             <span class="px-3 py-1 bg-sba-burgundy/10 text-sba-burgundy rounded-full">Fully Moderated</span>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 30-SECOND PROMO VIDEO SECTION -->
+  <section id="promo-video" class="py-12 md:py-16 px-4 bg-white border-b border-gray-200">
+    <div class="max-w-sm sm:max-w-md mx-auto">
+      <div class="text-center mb-6">
+        <span class="text-sba-burgundy text-xs font-bold uppercase tracking-wider">Campus & Program Overview</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-gray-900 mt-1">30 Seconds Inside Small Business Academy</h2>
+        <p class="text-gray-600 text-xs sm:text-sm mt-1">See how our Durban CBD workshops, safety training, and trade test pathways prepare learners for work and business.</p>
+      </div>
+
+      <div class="overflow-hidden rounded-2xl border border-gray-200 shadow-lg bg-black">
+        <video controls preload="metadata" playsinline poster="./class 2.png" class="w-full max-h-[30rem] object-contain mx-auto block">
+          <source src="./promo.mov" type="video/quicktime">
+          Your browser does not support the video tag.
+        </video>
       </div>
     </div>
   </section>
@@ -546,7 +576,7 @@
             <div class="p-2.5 bg-sba-burgundy/10 text-sba-burgundy rounded-lg flex-shrink-0"><i data-lucide="phone" class="w-4 h-4"></i></div>
             <div>
               <strong class="block text-gray-900">Tel:</strong>
-              <span class="text-gray-700">031 329 1297</span>
+              <a href="tel:0313291297" class="text-gray-700 hover:text-sba-burgundy transition">031 329 1297</a>
             </div>
           </div>
 
@@ -554,7 +584,7 @@
             <div class="p-2.5 bg-sba-burgundy/10 text-sba-burgundy rounded-lg flex-shrink-0"><i data-lucide="message-square" class="w-4 h-4"></i></div>
             <div>
               <strong class="block text-gray-900">WhatsApp:</strong>
-              <span class="text-gray-700">083 777 8392</span>
+              <a href="https://wa.me/27837778392" target="_blank" rel="noopener noreferrer" class="text-gray-700 hover:text-sba-burgundy transition">083 777 8392</a>
             </div>
           </div>
 
@@ -562,7 +592,7 @@
             <div class="p-2.5 bg-sba-burgundy/10 text-sba-burgundy rounded-lg flex-shrink-0"><i data-lucide="mail" class="w-4 h-4"></i></div>
             <div>
               <strong class="block text-gray-900">Email:</strong>
-              <span class="text-gray-700">info@smallbusinessacademy.college</span>
+              <a href="mailto:info@smallbusinessacademy.org.za" class="text-gray-700 hover:text-sba-burgundy transition">info@smallbusinessacademy.org.za</a>
             </div>
           </div>
 
@@ -575,6 +605,40 @@
                 111-113 Incubation Building, Seda eThekwini,<br>
                 Warwick, Durban CBD, South Africa
               </span>
+            </div>
+          </div>
+
+          <!-- Social Media Links -->
+          <div class="pt-4 border-t border-gray-200">
+            <strong class="block text-gray-900 mb-3">Connect With Us:</strong>
+            <div class="flex flex-wrap items-center gap-3">
+              <!-- Instagram -->
+              <a href="https://www.instagram.com/small.business.academy?gwpx=MTZtNjRkem82Z3BkcA%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" aria-label="Small Business Academy on Instagram" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg border border-gray-200 bg-white hover:border-sba-burgundy hover:text-sba-burgundy text-gray-800 font-semibold text-xs shadow-sm transition">
+                <svg class="w-4 h-4 text-sba-burgundy flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                </svg>
+                <span>Instagram</span>
+              </a>
+
+              <!-- LinkedIn -->
+              <a href="https://www.linkedin.com/in/small-business-academy-917170450?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener noreferrer" aria-label="Small Business Academy on LinkedIn" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg border border-gray-200 bg-white hover:border-sba-burgundy hover:text-sba-burgundy text-gray-800 font-semibold text-xs shadow-sm transition">
+                <svg class="w-4 h-4 text-sba-burgundy flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect width="4" height="12" x="2" y="9"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+
+              <!-- WhatsApp -->
+              <a href="https://wa.me/27837778392" target="_blank" rel="noopener noreferrer" aria-label="Chat with Small Business Academy on WhatsApp" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg border border-gray-200 bg-white hover:border-sba-burgundy hover:text-sba-burgundy text-gray-800 font-semibold text-xs shadow-sm transition">
+                <svg class="w-4 h-4 text-sba-burgundy flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                </svg>
+                <span>WhatsApp</span>
+              </a>
             </div>
           </div>
         </div>
@@ -631,10 +695,41 @@
 
   <!-- FOOTER -->
   <footer class="bg-gray-900 text-gray-400 text-xs py-6 border-t border-gray-800">
-    <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-3 text-center sm:text-left">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-4 text-center sm:text-left">
       <div>
         <p>&copy; 2026 Small Business Academy (G-Stuff Trading Pty Ltd). All rights reserved.</p>
       </div>
+
+      <div class="flex flex-wrap items-center justify-center gap-4">
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/small.business.academy?gwpx=MTZtNjRkem82Z3BkcA%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" aria-label="Small Business Academy on Instagram" class="inline-flex items-center gap-1.5 text-gray-200 hover:text-white transition">
+          <svg class="w-4 h-4 text-sba-burgundy flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+          </svg>
+          <span>Instagram</span>
+        </a>
+
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/in/small-business-academy-917170450?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener noreferrer" aria-label="Small Business Academy on LinkedIn" class="inline-flex items-center gap-1.5 text-gray-200 hover:text-white transition">
+          <svg class="w-4 h-4 text-sba-burgundy flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+            <rect width="4" height="12" x="2" y="9"></rect>
+            <circle cx="4" cy="4" r="2"></circle>
+          </svg>
+          <span>LinkedIn</span>
+        </a>
+
+        <!-- WhatsApp -->
+        <a href="https://wa.me/27837778392" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Small Business Academy on 083 777 8392" class="inline-flex items-center gap-1.5 text-gray-200 hover:text-white transition">
+          <svg class="w-4 h-4 text-sba-burgundy flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+          </svg>
+          <span>WhatsApp (083 777 8392)</span>
+        </a>
+      </div>
+
       <div class="flex gap-4">
         <a href="#about" class="hover:text-white transition">About Us</a>
         <a href="#offerings" class="hover:text-white transition">Offerings</a>
@@ -684,7 +779,7 @@
       {
         title: "Construction Trades",
         desc: "Electrician, Plumber, Welder, Bricklayer, Carpenter & ARPL Trade Testing.",
-        icon: "wrench"
+        icon: "hammer"
       },
       {
         title: "Health & Safety (OHS)",
